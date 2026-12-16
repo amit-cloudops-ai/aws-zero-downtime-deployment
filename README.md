@@ -1,7 +1,7 @@
 # 🚀 Zero-Downtime API Deployments with AWS API Gateway
 
 > **Blue-Green + Canary Deployment Strategy using AWS Console**  
-> Built by [Amit P M](https://github.com/Amitpm8) | [LinkedIn](https://www.linkedin.com/in/amitpm8)
+> Built by [Amit P M](https://github.com/amit-cloudops-ai) | [LinkedIn](https://www.linkedin.com/in/amitops)
 
 ---
 
@@ -438,4 +438,4 @@ advanced-api-deployment/
 
 ---
 
-*Built as part of hands-on AWS DevOps portfolio — [github.com/Amitpm8](https://github.com/Amitpm8)*
+*Built as part of hands-on AWS DevOps portfolio — [github.com/amit-cloudops-ai](https://github.com/amit-cloudops-ai)*
